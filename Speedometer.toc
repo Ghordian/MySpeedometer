@@ -1,0 +1,24 @@
+## Interface: 16001
+
+## Title: Speedometer
+## Notes: Muestra la velocidad actual del personaje en un panel flotante.
+## Author: Ghordjan
+## Version: 1.60.1.0.alpha.1
+
+## X-Curse-Project-ID: 1844326
+
+## ** Foundry library is installed as a stand-alone addon, so it is listed as a dependency here.
+#-#-Dependencies: Foundry-1.0
+
+## SavedVariables: SpeedometerDB
+
+Libs\Manifest.xml
+
+Locales\enUS.lua
+Locales\esES.lua
+
+Data\TransportData.lua
+Modules\Utils.lua
+Modules\Transport.lua
+
+Speedometer.lua

@@ -1,0 +1,26 @@
+## Interface: 11509, 16001, 20506, 50504, 120107
+## Title: Foundry-1.0
+## Notes: A library alternative to Ace3 for addons building with Blizzard APIs
+## Version: v1.0.117
+## Author: BawrLabs
+## X-License: MIT
+## Category: Library
+## X-Category: Library
+## X-Curse-Project-ID: 1558554
+## X-Wago-ID: RNLkL8Go
+## DefaultState: enabled
+## LoadOnDemand: 0
+## SavedVariables:
+## SavedVariablesPerCharacter:
+
+Foundry.lua
+Modules/Commands.lua
+Modules/Events.lua
+Modules/Lifecycle.lua
+Modules/DB.lua
+Modules/List.lua
+Modules/Settings.lua
+Modules/Tooltip.lua
+Modules/Menu.lua
+Modules/Window.lua
+AddonListTooltip.lua
